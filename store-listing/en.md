@@ -42,7 +42,7 @@ Note: To open Doc.aspx links, you need to be signed in to SharePoint in the brow
 ■ Unsupported links
 ・Sharing links in the /:p:/g/ or /:p:/s/ format (for example, "Anyone with the link") do not contain the file location and cannot be converted. They open in the browser as usual
 
-This extension is an unofficial tool and is not affiliated with Microsoft. Microsoft, SharePoint, PowerPoint, Excel, Word, and Office are trademarks of the Microsoft group of companies.
+This is an unofficial tool. It is not affiliated with or endorsed by Microsoft.
 ```
 
 ## Single purpose
