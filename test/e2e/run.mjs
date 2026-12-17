@@ -20,7 +20,7 @@ const catalog = JSON.parse(readFileSync(join(ext, '_locales', LANG, 'messages.js
 const msg = (key, ...subs) => catalog[key].message.replace(/\$([a-z_]+)\$/gi, (_, name) =>
   catalog[key].placeholders[name.toLowerCase()].content.replace(/\$(\d)/g, (__, i) => subs[i - 1]));
 console.log(`E2E_LANG=${LANG}`);
-const work = mkdtempSync(join(tmpdir(), 'sp-office-launcher-'));
+const work = mkdtempSync(join(tmpdir(), 'desktop-link-launcher-'));
 const HOST = 'contoso.sharepoint.com';
 const ORIGIN = `https://${HOST}`;
 const GUID_OK = 'aa3b8d18-237c-446c-9d6e-f98e2e9a8fba';

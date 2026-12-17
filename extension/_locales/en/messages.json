@@ -1,9 +1,9 @@
 {
   "extName": {
-    "message": "SharePoint Office Launcher"
+    "message": "Desktop Link Launcher"
   },
   "extShortName": {
-    "message": "SPO Launcher"
+    "message": "Desktop Link"
   },
   "extDescription": {
     "message": "Open PowerPoint, Excel, and Word links from your allowed SharePoint tenants directly in the Office desktop apps."
@@ -153,7 +153,7 @@
     "message": "SharePoint returned an unexpected response."
   },
   "optPageTitle": {
-    "message": "SharePoint Office Launcher Settings"
+    "message": "Desktop Link Launcher Settings"
   },
   "optManaged": {
     "message": "Some settings are managed by your organization and can't be changed."

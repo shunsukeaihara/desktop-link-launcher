@@ -7,7 +7,7 @@
 
 ## English
 
-This policy describes how SharePoint Office Launcher ("the extension") handles information.
+This policy describes how Desktop Link Launcher ("the extension") handles information.
 
 ### Information we collect
 
@@ -47,13 +47,13 @@ If this policy changes, this page will be updated.
 
 ### Contact
 
-https://github.com/shunsukeaihara/sharepoint-office-launcher/issues
+https://github.com/shunsukeaihara/desktop-link-launcher/issues
 
 ---
 
 ## 日本語
 
-SharePoint Office Launcher（以下「本拡張機能」）の個人情報の取り扱いについて説明します。
+Desktop Link Launcher（以下「本拡張機能」）の個人情報の取り扱いについて説明します。
 
 ### 収集する情報
 
@@ -93,4 +93,4 @@ SharePoint Office Launcher（以下「本拡張機能」）の個人情報の取
 
 ### お問い合わせ
 
-https://github.com/shunsukeaihara/sharepoint-office-launcher/issues
+https://github.com/shunsukeaihara/desktop-link-launcher/issues

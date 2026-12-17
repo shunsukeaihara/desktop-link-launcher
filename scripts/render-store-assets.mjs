@@ -20,29 +20,29 @@ const sampleLink = (fileName) =>
 const COPY = {
   ja: {
     sample: sampleLink('営業提案_2026Q4.pptx'),
-    s1Title: 'SharePoint のリンクを<br>Office アプリで<br>直接開く',
+    s1Title: '共有リンクを<br>デスクトップアプリで<br>直接開く',
     s1Body: 'Slack などから届いた PowerPoint・Excel・Word のリンクを検出し、ブラウザを経由せずデスクトップアプリで開きます。',
     flow: ['Slack のリンク', 'ブラウザ', 'Office アプリ'],
     s2Title: '許可したテナント<br>だけに反応します',
     s2Points: ['対象の SharePoint テナントを自分で登録', '編集モード／読み取り専用を選択', '組織ポリシーで一括配布にも対応', '外部へのデータ送信なし'],
-    tagline: 'SharePoint のリンクを<br>Office アプリで直接開く',
-    support: 'PowerPoint ・ Excel ・ Word ／ Chrome ・ Edge 対応',
+    tagline: '共有リンクを<br>デスクトップアプリで直接開く',
+    support: 'SharePoint / OneDrive の PowerPoint・Excel・Word に対応',
   },
   en: {
     sample: sampleLink('Sales Proposal 2026Q4.pptx'),
-    s1Title: 'Open SharePoint links<br>directly in<br>Office apps',
+    s1Title: 'Open document links<br>directly in<br>desktop apps',
     s1Body: 'Detects PowerPoint, Excel, and Word links shared in Slack and other apps, and opens them in the desktop app instead of the browser.',
     flow: ['Slack link', 'Browser', 'Office app'],
     s2Title: 'Works only on<br>tenants you allow',
     s2Points: ['Register your own SharePoint tenants', 'Choose edit or read-only mode', 'Deploy settings via enterprise policy', 'No data is sent to any third party'],
-    tagline: 'Open SharePoint links<br>directly in Office apps',
-    support: 'PowerPoint · Excel · Word  /  Chrome · Edge',
+    tagline: 'Open document links<br>directly in desktop apps',
+    support: 'PowerPoint, Excel & Word links on SharePoint / OneDrive',
   },
 };
 
 // 拡張機能ページを指定言語で開いて撮影する
 async function captureExtensionPages(lang, sample) {
-  const work = mkdtempSync(join(tmpdir(), 'sp-office-assets-'));
+  const work = mkdtempSync(join(tmpdir(), 'desktop-link-assets-'));
   const { ctx, close } = await launchWithExtension({ ext, userDataDir: join(work, 'profile'), lang });
   try {
     const isOurs = (w) => w.url().startsWith('chrome-extension://') && w.url().endsWith('/background.js');
@@ -132,7 +132,7 @@ for (const [lang, c] of Object.entries(COPY)) {
     <div style="height:100%;padding:36px;display:flex;flex-direction:column;justify-content:center;background:linear-gradient(135deg,#b7472a,#8f3320);color:#fff">
       <div style="display:flex;align-items:center;gap:14px">
         <div style="width:56px;height:56px;border-radius:12px;background:#fff">${iconInverted}</div>
-        <div style="font-size:24px;font-weight:700;line-height:1.2">SharePoint<br>Office Launcher</div>
+        <div style="font-size:24px;font-weight:700;line-height:1.2">Desktop Link<br>Launcher</div>
       </div>
       <p style="font-size:17px;line-height:1.5;margin:22px 0 0;opacity:.95">${c.tagline}</p>
     </div>`);
@@ -142,7 +142,7 @@ for (const [lang, c] of Object.entries(COPY)) {
       <div style="flex:1">
         <div style="display:flex;align-items:center;gap:18px">
           <div style="width:72px;height:72px;border-radius:16px;background:#fff">${iconInverted}</div>
-          <div style="font-size:30px;font-weight:700">SharePoint Office Launcher</div>
+          <div style="font-size:30px;font-weight:700">Desktop Link Launcher</div>
         </div>
         <h1 style="font-size:44px;line-height:1.3;margin:32px 0 16px">${c.tagline}</h1>
         <p style="font-size:20px;opacity:.9;margin:0">${c.support}</p>

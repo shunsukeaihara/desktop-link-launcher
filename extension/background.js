@@ -43,7 +43,7 @@ async function handle(tabId, frameId, url) {
     const launchUrl = `${chrome.runtime.getURL('launch.html')}?src=${encodeURIComponent(url)}`;
     await chrome.tabs.update(tabId, { url: launchUrl });
   } catch (e) {
-    console.warn('[sp-office-launcher] failed to handle navigation', e);
+    console.warn('[desktop-link-launcher] failed to handle navigation', e);
   }
 }
 

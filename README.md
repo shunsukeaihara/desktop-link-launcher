@@ -1,4 +1,4 @@
-# SharePoint Office Launcher (Chrome / Edge extension)
+# Desktop Link Launcher (Chrome / Edge extension)
 
 English | [日本語](README_jp.md)
 
@@ -32,7 +32,7 @@ When a link like `https://contoso.sharepoint.com/:p:/r/sites/Sales/Shared%20Docu
 Install from the Chrome Web Store or Edge Add-ons, then enter your tenant on the settings page.
 
 ### Manually (unpacked)
-1. Download `sharepoint-office-launcher-<version>.zip` from [Releases](https://github.com/shunsukeaihara/sharepoint-office-launcher/releases) and extract it.
+1. Download `desktop-link-launcher-<version>.zip` from [Releases](https://github.com/shunsukeaihara/desktop-link-launcher/releases) and extract it.
 2. Open `chrome://extensions` (or `edge://extensions`) and turn on Developer mode.
 3. Click **Load unpacked** and select the `extension` folder.
 

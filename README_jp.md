@@ -1,4 +1,4 @@
-# SharePoint Office Launcher（Chrome / Edge 拡張機能）
+# Desktop Link Launcher（Chrome / Edge 拡張機能）
 
 [English](README.md) | 日本語
 
@@ -10,7 +10,7 @@ Slack などから既定ブラウザ（Chrome / Edge）に渡された SharePoin
 - 対象は **ユーザー（または組織ポリシー）が許可リストに登録したテナントのみ**。既定の許可リストは空で、インストール直後に設定画面が開きます。登録するまでは一切介入しません。
 - 変換できないリンク・許可外のリンクは一切触らず、通常どおりブラウザで開きます。
 
-- ソースコード: https://github.com/shunsukeaihara/sharepoint-office-launcher
+- ソースコード: https://github.com/shunsukeaihara/desktop-link-launcher
 - プライバシーポリシー: [PRIVACY.md](PRIVACY.md)
 - ライセンス: [MIT](LICENSE)
 
@@ -96,7 +96,7 @@ https://contoso.sharepoint.com/:p:/r/sites/pj-sample/_layouts/15/Doc.aspx?source
 ## 2. 同梱物
 
 ```
-sharepoint-office-launcher-1.3.0/
+desktop-link-launcher-1.3.0/
 ├── README.md               … README（英語）
 ├── README_jp.md            … 本書（日本語）
 ├── package.json            … テスト / パッケージ用スクリプト定義
@@ -124,7 +124,7 @@ sharepoint-office-launcher-1.3.0/
     └── render-store-assets.mjs … 実際の画面を撮影してストア掲載用画像を生成（Playwright 使用）
 ```
 
-別途 `sharepoint-office-launcher-1.3.0-store.zip`（`manifest.json` がルートにある zip）を
+別途 `desktop-link-launcher-1.3.0-store.zip`（`manifest.json` がルートにある zip）を
 Chrome Web Store / Edge Add-ons へのアップロード用に用意しています（`npm run package` で再生成可能）。
 
 > 本書の `contoso` は Microsoft のドキュメントで使われる架空のテナント名です。実際の自社テナント名に読み替えてください。
@@ -191,7 +191,7 @@ Chrome Web Store / Edge Add-ons へのアップロード用に用意していま
 
 本拡張は特定テナントを埋め込んでいないため、そのまま一般公開できます。インストールしたユーザーは初回に開く設定画面で自分のテナントを登録します。
 
-- `sharepoint-office-launcher-1.3.0-store.zip` をそれぞれのストアに提出し、公開範囲を「公開（Public）」にします。
+- `desktop-link-launcher-1.3.0-store.zip` をそれぞれのストアに提出し、公開範囲を「公開（Public）」にします。
 - 審査用の文言（説明文・単一用途・権限の説明・リモートコード・プライバシー）は、言語別に [store-listing/ja.md](store-listing/ja.md)・[store-listing/en.md](store-listing/en.md) にまとめてあります。
 - 掲載用画像は `store-assets/ja/`・`store-assets/en/` にあります（各言語の UI で撮影）。
 
@@ -217,7 +217,7 @@ Chrome Web Store / Edge Add-ons へのアップロード用に用意していま
 
 #### A. Chrome Web Store（推奨）
 
-1. `sharepoint-office-launcher-1.3.0-store.zip` を Chrome Web Store デベロッパーダッシュボードにアップロード
+1. `desktop-link-launcher-1.3.0-store.zip` を Chrome Web Store デベロッパーダッシュボードにアップロード
 2. 公開設定を「非公開（Private: 自組織の Google Workspace ドメインのみ）」または「限定公開（Unlisted）」にする
 3. 発行された **拡張 ID**（32 文字）を控える
 4. ポリシーで強制インストール
@@ -254,7 +254,7 @@ GPO の場合は Chrome の ADMX テンプレートを導入し、
 <?xml version='1.0' encoding='UTF-8'?>
 <gupdate xmlns='http://www.google.com/update2/response' protocol='2.0'>
   <app appid='<拡張ID>'>
-    <updatecheck codebase='https://intra.example.com/ext/sp-office-launcher-1.3.0.crx' version='1.3.0' />
+    <updatecheck codebase='https://intra.example.com/ext/desktop-link-launcher-1.3.0.crx' version='1.3.0' />
   </app>
 </gupdate>
 ```
@@ -510,7 +510,7 @@ Start-Process "https://contoso.sharepoint.com/:p:/r/sites/Test/Shared%20Document
 ### ログの確認
 
 `chrome://extensions`（`edge://extensions`）→ 本拡張の「Service Worker」リンク（`service worker を検証`）で DevTools を開くと、
-エラー時に `[sp-office-launcher]` で始まるログが出ます。
+エラー時に `[desktop-link-launcher]` で始まるログが出ます。
 
 ### プロトコル登録の確認（Office 側の問題切り分け）
 
@@ -577,6 +577,11 @@ npm run package
 ---
 
 ## 14. 変更履歴・更新時の注意
+
+### 1.4.0
+
+- 拡張機能の名前を「Desktop Link Launcher」（短い名前は「Desktop Link」）に変更しました。商標の問題を避けるためで、動作と設定はこれまでと同じです。
+- GitHub リポジトリ名を `desktop-link-launcher` に変更しました。配布用 zip の名前も `desktop-link-launcher-<版>.zip` になります。
 
 ### 1.3.0
 

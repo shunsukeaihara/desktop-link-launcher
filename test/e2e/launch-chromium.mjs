@@ -28,6 +28,8 @@ export async function launchWithExtension({ ext, userDataDir, lang, args = [] })
     `--user-data-dir=${join(userDataDir)}`,
     '--no-first-run',
     '--no-default-browser-check',
+    // Cookie 暗号化用の鍵を macOS のキーチェーンに取りに行かせない（Playwright 自身の起動では自動で付く）
+    '--use-mock-keychain',
     ...common,
     // 値の「(xx)」は Chromium からは開く URL として扱われるため、他に URL を渡さない（headless は 1 つまで）
     '-AppleLanguages', `(${lang})`,

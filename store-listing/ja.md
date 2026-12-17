@@ -106,8 +106,8 @@ SharePoint のテナントは組織ごとに「<テナント名>.sharepoint.com�
 ## 「プライバシーへの取り組み」タブ
 
 - データ使用の申告：収集するデータの項目はすべて「なし」。SharePoint から取得するファイルの場所は、開発者に送信もせず端末に保存もしないため、「収集」にはあたりません。
-- プライバシーポリシーの URL：https://github.com/shunsukeaihara/sharepoint-office-launcher/blob/main/PRIVACY.md
-- サポート／ホームページの URL：https://github.com/shunsukeaihara/sharepoint-office-launcher
+- プライバシーポリシーの URL：https://github.com/shunsukeaihara/desktop-link-launcher/blob/main/PRIVACY.md
+- サポート／ホームページの URL：https://github.com/shunsukeaihara/desktop-link-launcher
 
 ## 画像（`store-assets/ja/`）
 

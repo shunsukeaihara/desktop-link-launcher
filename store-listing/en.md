@@ -106,8 +106,8 @@ No. All code is included in the package; no external scripts are loaded and noth
 ## Privacy practices tab
 
 - Data usage: select "none" for every category of collected data. The file location obtained from SharePoint is neither sent to the developer nor stored on the device, so it is not "collected".
-- Privacy policy URL: https://github.com/shunsukeaihara/sharepoint-office-launcher/blob/main/PRIVACY.md
-- Support / homepage URL: https://github.com/shunsukeaihara/sharepoint-office-launcher
+- Privacy policy URL: https://github.com/shunsukeaihara/desktop-link-launcher/blob/main/PRIVACY.md
+- Support / homepage URL: https://github.com/shunsukeaihara/desktop-link-launcher
 
 ## Images (`store-assets/en/`)
 
